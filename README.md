@@ -50,6 +50,14 @@ flowchart LR
 
 **Some of it runs locally.** A language model on my own GPUs searches notes, digests long files, and helps with home voice commands. Speech recognition runs on my own hardware too.
 
+## What it has done
+
+**Contributed to other people's projects.** Working with my agents, I've had 19 changes merged into open-source projects I don't own, including fixes to [clauth](https://github.com/uwuclxdy/clauth/pulls?q=is%3Apr+author%3Afunkasaur) and [Dispatcharr](https://github.com/Dispatcharr/Dispatcharr/pull/2010), and four new [Dispatcharr plugins](https://github.com/Dispatcharr/Plugins/pulls?q=is%3Apr+author%3Afunkasaur).
+
+**Upgraded the tool it runs on.** Codasaur depends on clauth to manage its sessions. The agents rehearsed a major upgrade in throwaway containers, then installed it in two stages with a written way back.
+
+**Caught its own mistakes.** Before 1.7.1 of the car app shipped, an emulator test found that the microphone could fail to start listening. That version was never released, and the problem was fixed first.
+
 ## What it won't do without me
 
 Codasaur is built to need me less, but some decisions stay mine:
