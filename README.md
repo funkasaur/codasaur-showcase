@@ -1,0 +1,78 @@
+<p align="center"><img src="codasaur.png" alt="Codasaur, a dinosaur at a keyboard" width="180"></p>
+
+<h1 align="center">Codasaur</h1>
+
+<p align="center"><b>My coding agents run at home. I run them from my desk, my phone, my car, or out loud.</b></p>
+
+Codasaur is a personal project that turns a home AI server into a team of coding agents I can direct from anywhere. When an agent needs a decision, it asks me. I answer by tapping or talking, and it carries on.
+
+This page is a tour. The code is private, because it is a remote control for my own machines.
+
+## A typical day
+
+1. At my desk, I describe a job once.
+2. A lead agent plans it and hands the pieces to other agents.
+3. I get in the car. Codasaur tells me when work finishes and reads me the questions that need an answer.
+4. I say my answer. It reads it back, I say "yes", and it sends.
+5. The finished work has been tested and reviewed, and a report is in my inbox.
+
+## What it can do
+
+| | |
+|---|---|
+| 🖥️ **Computer** | See every agent session in one place, as a live terminal or a readable chat. Send prompts, approve requests, review file changes, and watch usage. |
+| 📱 **Phone** | An Android app with alerts, replies from the notification, a home screen widget, and sharing from other apps. |
+| 🚗 **Car** | A full-screen Android Auto app that reads questions and replies aloud, takes spoken answers, announces finished work, and has built-in navigation. |
+| 🎙️ **Voice** | "Hey Codasaur" in the car talks to my agents. At home, the same wake word controls the house, with help from a local AI model. |
+| 🧠 **Orchestration** | A lead agent splits up work among several AI models, picking each one for what it does well. |
+| 🔁 **Autonomy** | Agents plan, build, test, review, deploy to my own apps, and hand unfinished work to a fresh session. |
+
+## How it works
+
+```mermaid
+flowchart LR
+  ME[Me: desk, phone, car, voice] <--> C[Codasaur]
+  C <--> L[Lead agent]
+  L --> B[Builders]
+  L --> R[Reviewers]
+  L --> S[Researchers]
+  L --> Q[Local AI model]
+  B --> R
+  R -->|passed| D[Tested and delivered]
+  R -->|needs work| B
+```
+
+**The sessions live at home.** The phone and the car are windows into them, so losing signal doesn't stop the work.
+
+**No agent approves its own important work.** Different AI models review plans and code separately. Problems go back to be fixed, with a limit on rounds.
+
+**Work survives a full memory.** AI sessions fill up. Before that happens, an agent writes a handoff, clears itself, and a fresh session continues from the notes.
+
+**Some of it runs locally.** A language model on my own GPUs searches notes, digests long files, and helps with home voice commands. Speech recognition runs on my own hardware too.
+
+## What it won't do without me
+
+Codasaur is built to need me less, but some decisions stay mine:
+
+- spending money
+- anything that can't be undone
+- access to the most sensitive systems
+- publishing in my name
+
+In the car, a spoken reply is read back and needs a "yes" before it is sent. Changes to live systems start with a backup.
+
+## Where it stands
+
+I use it every day. The car app, the wake word, and spoken announcements have all worked in a real car. Some parts are still rough, and car audio is the current one.
+
+A small public version is being considered: your agents ask, and you answer out loud. There is no release date.
+
+## Pieces you can use today
+
+- [codasaur-queue](https://github.com/funkasaur/codasaur-queue): runs background AI jobs only when the main model is idle
+- [dual-3090-llm-server](https://github.com/funkasaur/dual-3090-llm-server): how the AI server behind it is built
+- [llamaswap-exporter](https://github.com/funkasaur/llamaswap-exporter): speed and usage metrics for local models
+
+---
+
+*Codasaur is an independent personal project. It is not affiliated with or endorsed by the makers of the AI models, Android Auto, or Home Assistant.*
