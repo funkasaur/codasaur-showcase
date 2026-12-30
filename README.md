@@ -27,6 +27,43 @@ This page is a tour. The code is private, because it is a remote control for my 
 | 🧠 **Orchestration** | A lead agent splits up work among several AI models, picking each one for what it does well. |
 | 🔁 **Autonomy** | Agents plan, build, test, review, deploy to my own apps, and hand unfinished work to a fresh session. |
 
+## What it looks like
+
+These are the real screens, filled with made-up demo data.
+
+### 🖥️ Computer
+
+<img src="screenshots/desktop-dashboard.png" alt="Dashboard with a list of sessions on the left, a chat in the middle and the live terminal on the right" width="100%">
+
+*Every session in one list. The open one shows as a chat, with its live terminal beside it.*
+
+<img src="screenshots/desktop-chat.png" alt="A finished photo backup job, with a table of what was tested and a short explanation" width="100%">
+
+*A finished job: what was done, what was tested, and what to know.*
+
+<img src="screenshots/desktop-review.png" alt="Changed lines in three files, with a comment being written on one line" width="100%">
+
+*Checking an agent's changes and leaving a comment on a line.*
+
+### 📱 Phone
+
+<p>
+<img src="screenshots/phone-sessions.png" alt="Phone screen listing sessions, with one that needs an answer at the top" width="48%">
+<img src="screenshots/phone-question.png" alt="Phone screen with a question about card size and answers to tap" width="48%">
+</p>
+
+*Left: the sessions, with the ones that need me first. Right: a question to answer with a tap or in my own words.*
+
+### 🚗 Car
+
+<img src="screenshots/car-question.png" alt="Car screen with a waiting question and large answer buttons, above running and finished work" width="100%">
+
+*A question waiting in the car, with running and finished work below it.*
+
+<img src="screenshots/car-sessions.png" alt="Car screen listing seven sessions in three columns" width="100%">
+
+*All sessions on the car screen.*
+
 ## How it works
 
 ```mermaid
